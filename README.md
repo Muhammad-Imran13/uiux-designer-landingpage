@@ -1,2 +1,12 @@
-# uiux-designer-landingpage
-A highly responsive and clean portfolio landing page built using semantic HTML5 and modern CSS3. This project focuses on UI/UX principles, featuring a fluid grid system, custom Flexbox layouts, and subtle CSS animations to enhance user experience without using any external frameworks.
+# Responsive Portfolio Landing Page
+
+This project is a clean and modern landing page created as part of a web development assignment. It focuses on using semantic HTML and custom CSS for a professional look.
+
+## Key Features
+- **Fully Responsive:** Adapts to different screen sizes from mobile to desktop.
+- **Pure CSS Layout:** Built using Flexbox and CSS Grid without external frameworks.
+- **Modern UI:** Includes smooth hover effects and a clean typography.
+
+## Technologies Used
+- HTML5
+- CSS3 (Custom Variables & Media Queries)
