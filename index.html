@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Responsive Portfolio — Imran Dev</title>
+  <meta name="description" content="Responsive portfolio landing page built with HTML & CSS (Flexbox, animations, media queries)." />
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ 
+  <header class="site-header">
+    <div class="container header-inner">
+      
+      <div class="logo">Imran<span class="accent">Dev</span></div>
+     
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content slide-in-left">
+          <h1 class="hero-title">Muhammad Imran — UI/UX Designer</h1>
+          <p class="hero-sub">I design clean, user-centered interfaces and delightful interactions for web and mobile apps.</p>
+          <a href="#contact" class="btn primary-btn">Get in touch</a>
+        </div>
+        
+        <div class="hero-visual fade-in">
+          
+          <svg width="220" height="140" viewBox="0 0 220 140" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="0" y="0" width="220" height="140" rx="12" fill="#F6F8FA" />
+            <circle cx="60" cy="60" r="30" fill="#EAF2FF" />
+            <rect x="110" y="30" width="80" height="10" rx="5" fill="#EAF2FF" />
+            <rect x="110" y="50" width="60" height="10" rx="5" fill="#EAF2FF" />
+          </svg>
+        </div>
+      </div>
+    </section>
+    <section id="features" class="features">
+      <div class="container">
+        <h2 class="section-title">Highlights</h2>
+        <div class="features-grid">
+          <article class="card feature-card fade-in" style="--delay:0s;">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2L2 7l10 5 10-5-10-5z" fill="#4C6EF5" />
+                <path d="M2 17l10 5 10-5" stroke="#4C6EF5" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="card-title">Design Systems</h3>
+            <p class="card-desc">Creating scalable component systems for consistent product experiences.</p>
+          </article>
+          <article class="card feature-card fade-in" style="--delay:0.15s;">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="8" r="3" fill="#12B886" />
+                <path d="M6 20c1.5-4 10.5-4 12 0" stroke="#12B886" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="card-title">User Research</h3>
+            <p class="card-desc">User interviews and usability testing to inform design decisions.</p>
+          </article>
+          <article class="card feature-card fade-in" style="--delay:0.3s;">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="3" y="7" width="18" height="10" rx="2" fill="#FFB703" />
+                <path d="M7 11h10" stroke="#fff" stroke-width="1.2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="card-title">Prototyping</h3>
+            <p class="card-desc">Interactive prototypes to validate flows and polish micro-interactions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services">
+      <div class="container">
+        <h2 class="section-title">Services</h2>
+        <div class="services-grid">
+          <article class="card service-card">
+            <div class="card-icon" aria-hidden="true">🎨</div>
+            <h3 class="card-title">Product Design</h3>
+            <p class="card-desc">End-to-end product design from discovery to delivery.</p>
+          </article>
+
+          <article class="card service-card">
+            <div class="card-icon" aria-hidden="true">📱</div>
+            <h3 class="card-title">Mobile UI</h3>
+            <p class="card-desc">Designing intuitive mobile experiences with accessibility in mind.</p>
+          </article>
+
+          <article class="card service-card">
+            <div class="card-icon" aria-hidden="true">⚡</div>
+            <h3 class="card-title">UX Strategy</h3>
+            <p class="card-desc">Aligning business goals with user needs to maximize impact.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container about-inner">
+        <h2 class="section-title">About</h2>
+        <div class="about-grid">
+          <div class="about-box">
+            <h3>Our Mission</h3>
+            <p>To craft human-centered digital products that solve real problems and delight users.</p>
+          </div>
+          <div class="about-box">
+            <h3>Our Vision</h3>
+            <p>To make the web more usable and accessible through thoughtful design and collaboration.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-grid">
+
+          <form class="contact-form" action="#" method="post" novalidate>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required placeholder="Your name" />
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="you@example.com" />
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Tell me about your project..."></textarea>
+
+            <button type="submit" class="btn primary-btn">Send Message</button>
+          </form>
+
+          <div class="map-wrapper" aria-hidden="false">
+
+            <iframe title="Company location" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d24176.51863849258!2d-74.0059412!3d40.7127837!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzXCsDQyJzQ2LjAiTiA3NMKwMDAnNTUuMCJX!5e0!3m2!1sen!2sus!4v1600000000000!5m2!1sen!2sus" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="logo">Imran<span class="accent">Dev</span></div>
+          <p class="muted">Crafting human-centered digital products—UI/UX design, prototyping, and research.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p class="muted">imrandev@gmail.com<br>+92 (555) 123-4567</p>
+          <div class="socials" aria-label="Social links">
+            <a href="#" class="social" aria-label="Twitter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M22 5.9c-.6.3-1.2.5-1.9.6.7-.4 1.2-1 1.4-1.8-.7.4-1.5.7-2.3.9-.7-.7-1.7-1.2-2.7-1.2-2 0-3.6 1.6-3.6 3.6 0 .3 0 .6.1.9C7.7 9.4 5.2 8 3.4 6c-.4.6-.6 1.2-.6 1.9 0 1.2.6 2.3 1.5 2.9-.5 0-1-.2-1.4-.4v.1c0 1.8 1.3 3.3 3 3.6-.3.1-.6.1-.9.1-.2 0-.4 0-.6-.1.4 1.2 1.5 2 2.9 2-1 0-1.8.3-2.5.6.6.9 1.6 1.5 2.8 1.5C5.9 20.4 3.4 21 1.7 21c1.1.7 2.5 1.1 3.9 1.1 4.7 0 7.3-3.9 7.3-7.3v-.3c.5-.3 1-1 1.3-1.6-.5.2-1 .4-1.5.5z" fill="currentColor"/></svg>
+            </a>
+            <a href="#" class="social" aria-label="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM0 8h5v13H0zM7.5 8h4.8v1.8h.1c.7-1.2 2.5-2.4 5.1-2.4 5.5 0 6.5 3.6 6.5 8.2V21h-5v-6.3c0-1.5 0-3.4-2.1-3.4-2.1 0-2.4 1.6-2.4 3.3V21h-5V8z" fill="currentColor"/></svg>
+            </a>
+            <a href="#" class="social" aria-label="GitHub">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 .5C5.7.5.9 5.3.9 11.6c0 4.7 3 8.7 7.2 10.1.5.1.7-.2.7-.5v-1.8c-2.9.6-3.5-1.3-3.5-1.3-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 .1 1.5.8 1.6 1.1 1 .1 2.2.2 3.5-.9 0-.7.3-1.3.6-1.6-2.3-.3-4.7-1.2-4.7-5.3 0-1.1.4-2.1 1.1-2.8-.1-.3-.5-1.4.1-2.9 0 0 .9-.3 3 1.1.9-.2 1.8-.3 2.7-.3s1.8.1 2.7.3c2.1-1.4 3-1.1 3-1.1.6 1.5.2 2.6.1 2.9.7.7 1.1 1.6 1.1 2.8 0 4.1-2.4 5-4.7 5.3.4.4.8 1 .8 2v3c0 .3.2.6.7.5 4.2-1.4 7.2-5.4 7.2-10.1C23.1 5.3 18.3.5 12 .5z" fill="currentColor"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div class="footer-bottom-inner">
+        <p>© 2025 Muhammad Imran. All rights reserved.</p>
+        <nav class="footer-legal">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
